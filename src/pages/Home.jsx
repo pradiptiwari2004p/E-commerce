@@ -109,7 +109,7 @@ const Home = () => {
                 <div className="relative rounded-3xl bg-white border border-slate-200/90 shadow-2xl p-6 overflow-hidden">
                   <div className="relative aspect-4/3 rounded-2xl bg-gradient-to-tr from-slate-100 to-indigo-50/50 p-6 flex items-center justify-center overflow-hidden">
                     <img
-                      src="https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_.jpg"
+                      src="https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png"
                       alt="Featured Monitor"
                       className="max-h-56 object-contain mix-blend-multiply transition-transform duration-500 hover:scale-105"
                     />
